@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>KFC Menu Section</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Top navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: white;
+      border-bottom: 1px solid #eee;
+    }
+
+    .navbar-left {
+      display: flex;
+      align-items: center;
+    }
+
+    .navbar-left img {
+      height: 30px;
+      margin-right: 20px;
+    }
+
+    .navbar-left a {
+      margin-right: 20px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    .navbar-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .navbar-right a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    .navbar-right img {
+      height: 40px;
+    }
+
+    /* Banner section */
+    .banner {
+      background-color: #1c1c1e;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .banner h2 {
+      font-size: 20px;
+      margin: 0;
+      font-weight: bold;
+    }
+
+    .start-order-btn {
+      margin-top: 15px;
+      padding: 15px 30px;
+      background-color: #e4002b;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+
+    .start-order-btn:hover {
+      background-color: #c70026;
+    }
+
+    /* Base */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      color: #333;
+    }
+    .container {
+      display: flex;
+      padding: 40px;
+      gap: 40px;
+    }
+
+    /* Sidebar Menu */
+    .sidebar {
+      min-width: 200px;
+    }
+    .sidebar h2 {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .sidebar ul {
+      padding: 0;
+      list-style: none;
+    }
+    .sidebar ul li {
+      margin: 12px 0;
+      font-size: 16px;
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+    .sidebar ul li:hover,
+    .sidebar ul li.active {
+      color: #000;
+      font-weight: bold;
+    }
+
+    /* Offers Hero */
+    .offers-hero {
+      flex-grow: 1;
+      position: relative;
+    }
+    .offers-hero h2 {
+      margin: 0 0 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    .offer-cards {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      padding-bottom: 10px;
+    }
+    .offer-card {
+      flex: 0 0 300px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      position: relative;
+    }
+    .offer-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .offer-info {
+      padding: 20px;
+      text-align: center;
+    }
+    .offer-info h3 {
+      margin: 8px 0;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    .offer-info p {
+      margin: 4px 0;
+      color: #666;
+    }
+    .offer-info a {
+      display: block;
+      margin: 10px 0;
+      color: #000;
+      text-decoration: underline;
+    }
+    .offer-info button {
+      margin-top: 10px;
+      padding: 12px 0;
+      width: 80%;
+      background: #000;
+      border: none;
+      border-radius: 25px;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* Box Meals Section */
+    .box-section {
+      padding: 40px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      margin-top: 20px;
+    }
+    .box-section h2 {
+      margin-top: 0;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .product-card {
+      margin-top: 20px;
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .product-card img {
+      width: 100%;
+      display: block;
+      border-bottom: 1px solid #eee;
+    }
+    .product-content {
+      padding: 20px;
+    }
+    .product-content h3 {
+      font-size: 20px;
+      margin: 0 0 8px;
+    }
+    .product-content .veg-tag {
+      display: inline-block;
+      color: #d10c1d;
+      font-size: 14px;
+      vertical-align: middle;
+      margin-bottom: 8px;
+    }
+    .product-content .price {
+      font-size: 22px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+    .product-content .desc {
+      color: #555;
+      line-height: 1.4;
+    }
+    .add-btn {
+      margin-top: 20px;
+      padding: 12px 30px;
+      background: #e4002b;
+      border: none;
+      border-radius: 30px;
+      color: #fff;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+  </style>
+</head>
+<body>
+
+    <!-- Top navbar -->
+  <div class="navbar">
+    <div class="navbar-left">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1ZcQq0_AyPpAK0lv3tUffBXcO3th8a1y0zQ&s" alt="KFC Logo">
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/Smit/Menu.html">Menu</a>
+      <a href="#">Deals</a>
+    </div>
+    <div class="navbar-right">
+      <a href="file:///C:/Users/SMIT%20PATEL/Desktop/smit%20KFC/sign%20in.html">Sign in</a>
+      <img src="https://images.ctfassets.net/wtodlh47qxpt/25FSYFuEtGct8NSrtpKe6d/b602f6fe0bf294e6a6dff5d7648bf594/KFC_Logo.svg?h=120&w=120&fm=webp&fit=fill" alt="Bucket Icon">
+    </div>
+  </div>
+
+  <!-- Banner -->
+  <div class="banner">
+    <h2>LET'S ORDER FOR DELIVERY, PICK UP, OR DINE-IN</h2><br><br>
+<a href="file:///C:/Users/SMIT%20PATEL/Desktop/smit%20KFC/LET'S%20ORDER%20FOR%20DELIVERY,%20PICK%20UP,%20OR%20DINE-IN.html" button class="start-order-btn">Start Order</button></a>
+
+  </div>
+
+<div class="container">
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2 class="active">KFC MENU</h2>
+    <ul>
+      <a href="file:///C:/Users/SMIT%20PATEL/Desktop/smit%20KFC/Epic%20Bucket%20of%20the%20Day.html">Epic Bucket of the Day</a><br><br>
+      <a href="file:///C:/Users/SMIT%20PATEL/Desktop/smit%20KFC/Box%20Meals.html">Box Meals</a><br><br>
+      <a href="file:///C:/Users/SMIT%20PATEL/Desktop/smit%20KFC/VARIETY%20BUCKETS.html">Variety Buckets</a><br><br>
+      <a href="file:///C:/Users/SMIT%20PATEL/Desktop/smit%20KFC/Chicken%20Buckets.html">Chicken Buckets</a><br><br>
+      <a href="file:///C:/Users/SMIT%20PATEL/Desktop/smit%20KFC/Burgers.html">Burgers</a><br><br>
+      <a href="file:///C:/Users/SMIT%20PATEL/Desktop/smit%20KFC/SNACKS.html">Snacks</a><br><br>
+      <a href="file:///C:/Users/SMIT%20PATEL/Desktop/smit%20KFC/VALUE%20LUNCH%20SPECIALS.html">Value Lunch Specials</a>
+    </ul>
+  </div>
+
+  <!-- Offers Carousel -->
+  <div class="offers-hero">
+    <h2>SAVE MORE AS YOU ORDER</h2>
+    <div class="offer-cards">
+      <div class="offer-card">
+        <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/offers/xl/PHP75.jpg?ver=68.64" alt="RS75 Off">
+        <div class="offer-info">
+          <h3>RS 75 OFF</h3><br><br>
+          <p>Min. Order Value 599</p><br>
+          <a href="#">View Details</a><br>
+          <button>Apply Offer</button>
+        </div>
+      </div>
+      <div class="offer-card">
+        <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/offers/xl/PHP75.jpg?ver=68.64" alt="Veg Zinger">
+        <div class="offer-info">
+          <h3>FREE VEG ZINGER</h3><br><br>
+          <p>Min. Order Value 499</p><br>
+          <a href="#">View Details</a><br>
+          <button>Apply Offer</button>
+        </div>
+      </div>
+      <div class="offer-card">
+        <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/offers/xl/FREEROLL.jpg?ver=68.64" alt="Chicken Roll">
+        <div class="offer-info">
+          <h3>FREE DOUBLE CHICKEN ROLL</h3><br>
+          <p>Min. Order Value 999</p><br>
+          <a href="#">View Details</a><br>
+          <button>Apply Offer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>

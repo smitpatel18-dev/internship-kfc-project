@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Start Your Order</title>
+  
+  <style>body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f6f2;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.order-container {
+  background-color: #fff;
+  padding: 40px 30px;
+  width: 90%;
+  max-width: 600px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+  position: relative;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.close-btn {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.order-question {
+  font-size: 22px;
+  font-weight: 800;
+  margin: 30px 0;
+}
+
+.order-options {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.order-btn {
+  padding: 15px 0;
+  font-size: 16px;
+  border: 2px solid #000;
+  border-radius: 40px;
+  background-color: transparent;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.order-btn:hover {
+  background-color: #000;
+  color: #fff;
+}
+</style>
+
+</head>
+<body>
+  <div class="order-container">
+    <div class="order-header">
+      <h1>START YOUR ORDER</h1>
+      <span class="close-btn">&times;</span>
+    </div>
+
+    <h2 class="order-question">
+      HOW WOULD YOU LIKE TO <br> RECEIVE YOUR ORDER?
+    </h2>
+
+    <div class="order-options">
+      <button class="order-btn">Delivery</button>
+      <button class="order-btn">Pick up</button>
+      <button class="order-btn">Dine In</button>
+    </div>
+  </div>
+</body>
+</html>

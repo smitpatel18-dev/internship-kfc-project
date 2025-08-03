@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>KFC Box Meals</title>
+  <style>
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Top navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: white;
+      border-bottom: 1px solid #eee;
+    }
+
+    .navbar-left {
+      display: flex;
+      align-items: center;
+    }
+
+    .navbar-left img {
+      height: 30px;
+      margin-right: 20px;
+    }
+
+    .navbar-left a {
+      margin-right: 20px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    .navbar-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .navbar-right a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    .navbar-right img {
+      height: 40px;
+    }
+
+    /* Banner section */
+    .banner {
+      background-color: #1c1c1e;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .banner h2 {
+      font-size: 20px;
+      margin: 0;
+      font-weight: bold;
+    }
+
+    .start-order-btn {
+      margin-top: 15px;
+      padding: 15px 30px;
+      background-color: #e4002b;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+
+    .start-order-btn:hover {
+      background-color: #c70026;
+    }
+
+    body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+}
+
+.box-meals {
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.box-meals h2 {
+  font-size: 36px;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.meal-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: space-between;
+}
+
+.meal-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  overflow: hidden;
+  width: 30%;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+}
+
+.meal-card:hover {
+  transform: translateY(-5px);
+}
+
+.meal-card img {
+  width: 100%;
+  height: auto;
+}
+
+.meal-content {
+  padding: 20px;
+}
+
+.meal-content h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.non-veg {
+  color: #e4002b;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.description {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.add-to-cart {
+  background-color: #e4002b;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.add-to-cart:hover {
+  background-color: #c60024;
+}
+
+  </style>
+</head>
+<body>
+    <!-- Top navbar -->
+  <div class="navbar">
+    <div class="navbar-left">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1ZcQq0_AyPpAK0lv3tUffBXcO3th8a1y0zQ&s" alt="KFC Logo">
+      <a href="file:///E:/OneDrive/Desktop/SNT%20Soultion/Smit/Menu.html">Menu</a>
+      <a href="#">Deals</a>
+    </div>
+    <div class="navbar-right">
+      <a href="file:///C:/Users/SMIT%20PATEL/Desktop/smit%20KFC/sign%20in.html">Sign in</a>
+      <img src="https://images.ctfassets.net/wtodlh47qxpt/25FSYFuEtGct8NSrtpKe6d/b602f6fe0bf294e6a6dff5d7648bf594/KFC_Logo.svg?h=120&w=120&fm=webp&fit=fill" alt="Bucket Icon">
+    </div>
+  </div>
+
+  <!-- Banner -->
+  <div class="banner">
+    <h2>LET'S ORDER FOR DELIVERY, PICK UP, OR DINE-IN</h2><br><br>
+    <a href="file:///C:/Users/SMIT%20PATEL/Desktop/smit%20KFC/LET'S%20ORDER%20FOR%20DELIVERY,%20PICK%20UP,%20OR%20DINE-IN.html" button class="start-order-btn">Start Order</button></a>
+  </div>
+
+  <section class="box-meals">
+    <h2>Box Meals</h2>
+    <div class="meal-container">
+      
+      <!-- Meal Card 1 -->
+      <div class="meal-card">
+        <img src="https://images.ctfassets.net/wtodlh47qxpt/MJpGgM0e60ukhQ6rbIRTQ/57db82b73bed2a1316e233a61134b5b7/D-PR00002167-prod?h=600&w=800&fm=webp&fit=fill" alt="All Chicken Box">
+        <div class="meal-content">
+          <h3>All Chicken Box</h3>
+          <p class="non-veg">🔺 Non veg</p>
+          <p class="price">₹189.52</p>
+          <p class="description">A Box with your favorites! Get 1 pc Hot & Crispy, 2 Hot Wings & 1 Chicken Strip at a deal price</p>
+          <button class="add-to-cart">Add to cart 🛒</button>
+        </div>
+      </div>
+
+      <!-- Meal Card 2 -->
+      <div class="meal-card">
+        <img src="https://orderserv-kfc-assets.yum.com/15895bb59f7b4bb588ee933f8cd5344a/images/items/xl/D-PR00001002.jpg?ver=68.65" alt="Classic Zinger Box">
+        <div class="meal-content">
+          <h3>Classic Zinger Box</h3>
+          <p class="non-veg">🔺 Non veg</p>
+          <p class="price">₹328.57</p>
+          <p class="description">A deal for Zinger lovers : Get 1 Classic Zinger, 2 Hot Wings, Reg Fries, Pepsi PET 475ml</p><br>
+          <button class="add-to-cart">Add to cart 🛒</button>
+        </div>
+      </div>
+
+      <!-- Meal Card 3 -->
+      <div class="meal-card">
+        <img src="https://images.ctfassets.net/wtodlh47qxpt/NbYUVOZ9e2b78HuGU5Pmk/05b0852560f2fd0ff21bba6b085fe6a3/D-PR00001003-prod?h=600&w=800&fm=webp&fit=fill" alt="Tandoori Zinger Box">
+        <div class="meal-content">
+          <h3>Tandoori Zinger Box</h3>
+          <p class="non-veg">🔺Non veg</p>
+          <p class="price">₹339.04</p>
+          <p class="description">A deal for Tandoori lovers : Get 1 Tandoori Zinger, 2 Hot Wings, 1 Veg Patty & 1 Pepsi 475ml</p>
+          <button class="add-to-cart">Add to cart 🛒</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>

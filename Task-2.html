@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Image Information Page</title>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"> </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+     
+    <style>
+       
+         body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background-color: #f0f0f0;
+        }
+
+        .logo img {
+            height: 50px;
+            border-radius: 10px;
+            transition: transform 0.4s;
+        }
+
+         .logo img:hover {
+            transform: scale(1.1);
+        }
+
+        .search-bar input {
+            padding: 8px;
+            width: 300px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .nav-buttons button {
+            margin-left: 15px;
+            padding: 8px 15px;
+            border: none;
+            background-color: #007BFF;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .nav-buttons button:hover {
+            background-color: #0056b3;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .upper-section, .lower-section {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .upper-section .left-image { width: 60%; }
+        .lower-section .left-image { width: 70%; }
+        .lower-section .right-image { width: 50%; }
+
+        .upper-section .right-content {
+            width: 60%;
+        }
+
+        .lower-section .center-content {
+            width: 60%;
+            text-align: center;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+        .section-box {
+            padding: 30px;
+            background-color: #f8f8f8;
+        }
+
+        .section-box:hover {
+            transform: translateY(-5px);
+        }
+
+         footer {
+            background-color: #f0f0f0;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        .social-icons img {
+            width: 40px;
+            margin: 10px;
+            vertical-align: middle;
+        }
+
+        .social-icons img:hover {
+            transform: scale(1.2);
+        }
+
+        .social-icons {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="c:\Users\SMIT PATEL\Desktop\smit KFC\logo messi.png" alt="Logo" class="wow animate__animated animate__zoomIn">
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search...">
+        </div>
+        <div class="nav-buttons">
+            <button>Home</button>
+            <button>About</button>
+            <button>Info</button>
+        </div>
+    </header>
+
+    <script>
+        new WOW().init();
+    </script>
+
+    <h1>Image Information Page</h1>
+
+    <div class="upper-section">
+        <div class="left-image">
+            <img src="c:\Users\SMIT PATEL\Desktop\smit KFC\image 4.jpeg" alt="Upper Left Image" class="wow animate__animated animate__slideInLeft" >
+        </div>
+        <div class="center-content section-box">
+            <h2 class="wow animate__animated animate__zoomIn">Introduction</h2>
+            <p class="wow animate__animated animate__slideInRight">Born in Rosario, Argentina, in 1987, Lionel Messi is widely regarded as one 
+                of the greatest football players of all time, and his illustrious career 
+                proves why. The Argentinean footballer, who holds a record eight Ballon 
+                d'Or awards, has displayed his talent early on and has always been destined
+                for greatness.
+            </p>
+        </div>
+    </div>
+
+    <div class="lower-section">
+        <div class="left-image">
+            <img src="c:\Users\SMIT PATEL\Desktop\smit KFC\image 5.jpeg" alt="Lower Left Image" class="wow animate__animated animate__slideInLeft">
+        </div>
+
+        <div class="center-content section-box">
+            <h2 class="wow animate__animated animate__zoomIn">Why is Messi Famous?</h2>
+            <p class="wow animate__animated animate__zoomIn">Lionel Messi is famous for his exceptional football skills, including his 
+                dribbling, vision, and scoring ability, which have made him one of the 
+                greatest players of all time. He is also renowned for his numerous 
+                individual awards and accomplishments, such as his record eight Ballon 
+                d'Or awards. 
+            </p>
+        </div>
+
+        <div class="right-image">
+            <img src="c:\Users\SMIT PATEL\Desktop\smit KFC\image 3.jpg" alt="Lower Right Image" class="wow animate__animated animate__slideInRight">
+        </div>
+    </div>
+
+    <footer>
+        <p>Follow Us</p>
+        <div class="social-icons">
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/145/145802.png" alt="Facebook"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733635.png" alt="Twitter"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="Telegram"></a>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>KFC Sign In</title>
+  
+<style>
+  body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #fff;
+  margin: 0;
+}
+
+.container {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.top-link {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.logo {
+  width: 60px;
+  margin: 20px 0;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 20px 0;
+  text-transform: uppercase;
+}
+
+form {
+  margin-top: 20px;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input[type="tel"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 15px;
+  border: none;
+  border-bottom: 1px solid #000;
+  font-size: 16px;
+}
+
+.policy-text {
+  font-size: 12px;
+  color: #555;
+  margin: 10px 0 20px;
+}
+
+.policy-text a {
+  color: #000;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.primary-btn {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 14px 30px;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 30px 0 20px;
+  color: #555;
+}
+
+.divider hr {
+  flex: 1;
+  border: none;
+  border-top: 1px solid #aaa;
+}
+
+.divider span {
+  padding: 0 10px;
+  font-size: 14px;
+}
+
+.guest-btn {
+  border: 2px solid #000;
+  background: transparent;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+</style>
+
+</head>
+<body>
+  <div class="container">
+    <p class="top-link">Sign In / Sign up</p>
+    <img src="https://1000logos.net/wp-content/uploads/2017/03/KFC-Logo.png" alt="KFC Logo" class="logo">
+
+    <h2>LET’S SIGN IN OR CREATE ACCOUNT WITH YOUR PHONE NUMBER!</h2>
+
+    <form>
+      <label for="phone">Phone Number*</label>
+      <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+      <p class="policy-text">
+        By “logging in to KFC”, you agree to our 
+        <a href="#">Privacy Policy</a> and 
+        <a href="#">Terms & Conditions</a>.
+      </p>
+      <button type="submit" class="primary-btn">Send Me a Code</button>
+    </form>
+
+    <div class="divider">
+      <hr><span>or</span><hr>
+    </div>
+
+    <button class="guest-btn">Skip, Continue As Guest</button>
+  </div>
+</body>
+</html>

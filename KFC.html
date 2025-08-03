@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>KFC Clone</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Top navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: white;
+      border-bottom: 1px solid #eee;
+    }
+
+    .navbar-left {
+      display: flex;
+      align-items: center;
+    }
+
+    .navbar-left img {
+      height: 30px;
+      margin-right: 20px;
+    }
+
+    .navbar-left a {
+      margin-right: 20px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    .navbar-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .navbar-right a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    .navbar-right img {
+      height: 40px;
+    }
+
+    /* Banner section */
+    .banner {
+      background-color: #1c1c1e;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .banner h2 {
+      font-size: 20px;
+      margin: 0;
+      font-weight: bold;
+    }
+
+    .start-order-btn {
+      margin-top: 15px;
+      padding: 15px 30px;
+      background-color: #e4002b;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+
+    .start-order-btn:hover {
+      background-color: #c70026;
+    }
+
+    /* Menu Section */
+    .menu-section {
+      padding: 40px 30px;
+    }
+
+    .menu-section h2 {
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .menu-grid img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Footer */
+.footer {
+  background-color: #1c1c1e;
+  color: white;
+  padding: 40px 30px;
+  font-size: 14px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.footer-column h4 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.footer-column p {
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+.footer-logo {
+  width: 80px;
+}
+
+.footer-app {
+  width: 130px;
+  margin-top: 10px;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 13px;
+  opacity: 0.7;
+}
+.social-icons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  padding: 20px 0;
+  background-color: #1c1c1e;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #555;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.icon:hover {
+  background-color: white;
+  color: #1c1c1e;
+}
+
+
+  </style>
+</head>
+<body>
+
+  <!-- Top navbar -->
+  <div class="navbar">
+    <div class="navbar-left">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1ZcQq0_AyPpAK0lv3tUffBXcO3th8a1y0zQ&s" alt="KFC Logo">
+      <a href="file:///C:/Users/SMIT%20PATEL/Desktop/smit%20KFC/Menu.html">Menu</a>
+      <a href="#">Deals</a>
+    </div>
+    <div class="navbar-right">
+      <a href="file:///C:/Users/SMIT%20PATEL/Desktop/smit%20KFC/sign%20in.html">Sign in</a>
+      <img src="https://images.ctfassets.net/wtodlh47qxpt/25FSYFuEtGct8NSrtpKe6d/b602f6fe0bf294e6a6dff5d7648bf594/KFC_Logo.svg?h=120&w=120&fm=webp&fit=fill" alt="Bucket Icon">
+    </div>
+  </div>
+
+  <!-- Banner -->
+  <div class="banner">
+    <h2>LET'S ORDER FOR DELIVERY, PICK UP, OR DINE-IN</h2><br><br>
+    <a href="file:///C:/Users/SMIT%20PATEL/Desktop/smit%20KFC/LET'S%20ORDER%20FOR%20DELIVERY,%20PICK%20UP,%20OR%20DINE-IN.html" button class="start-order-btn">Start Order</button></a>
+  </div>
+
+  <!-- Menu Categories -->
+  <div class="menu-section">
+    <h2>Browse Menu Categories</h2>
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <img src="https://images.ctfassets.net/wtodlh47qxpt/25aE0KL8SbTbbmTvTwMDAZ/a9c04fd8394c8a10d57f99aad62e49fe/KFC-category-EPIC-Bucket-2_Peri-Peri-10-Pc-Chicken-Strips-_-2-Dips_-28th-JAN.jpg?fm=webp&fit=fill" alt="menu 1">
+            <h3>EPIC BUCKET OF THE DAY</h3>
+        </div>
+      
+        <div class="menu-item">
+            <img src="https://images.ctfassets.net/wtodlh47qxpt/7LVsX8SHRJVgHaXKPpovRx/378ea17911d818feeff6f6606b881f5c/Category_image.jpg?fm=webp&fit=fill" alt="Menu 2">
+            <h3>KFC TREATS @RS 179</h3>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.ctfassets.net/wtodlh47qxpt/7zQ4a4xD9BW9Qyl03WlTqR/bbcea04b544b8700ea7fe7834d85feb7/KFC-Box-Meals.jpg?fm=webp&fit=fill" alt="Menu 3">
+            <h3>BOX MEALS</h3>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.ctfassets.net/wtodlh47qxpt/5iYMlSgO8gr09Rjbn185qs/8f330ee5eb94ba4eff4f4552e361218d/KFC-Variety-Bucket.jpg?fm=webp&fit=fill"alt="menu 4">
+            <h3>VARIETY BUCKETS</h3>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.ctfassets.net/wtodlh47qxpt/2A4wJjZ8ZvCyj7RSxI3iTk/f403b8ceb2f120bf7ef36d5a913ddf6f/KFC-White-Chicken-Bucket.jpg?fm=webp&fit=fill"alt="menu 5">
+            <h3>CHICKEN BUCKETS</h3>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.ctfassets.net/wtodlh47qxpt/3NdeHBtjjYPHMAoOTpEZ0w/d6c6fadd15bcfa8f6bc969aa02207f0c/KFC-Burger.jpg?fm=webp&fit=fill"alt="menu 6">
+            <h3>BURGERS</h3>
+        </div>
+
+         <div class="menu-item">
+            <img src="https://images.ctfassets.net/wtodlh47qxpt/5VQAImh8fghx8cYtmjRBxu/050c6b65545546ecca314321a5dddc15/CAT89?fm=webp&fit=fill"alt="menu 7">
+            <h3>SNACKS</h3>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.ctfassets.net/wtodlh47qxpt/3XJELuUtdk0lTpnGRWnJvW/bc0cf7c981fb86e85a8b75be1fdc5f39/KFC-Value-Lunch.jpg?fm=webp&fit=fill"alt="menu 8">
+            <h3>VALUE LUNCH SPECIALS</h3>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.ctfassets.net/wtodlh47qxpt/7tEmaFwdTOKmVNf724nD21/cb386eac4c508bce817d3daa22a1d3b6/KFC-rice-bowl.jpg?fm=webp&fit=fill"alt="menu 9">
+            <h3>RICE BOWLZ</h3>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.ctfassets.net/wtodlh47qxpt/1cS5c1DDcmYuwT0g2edC3f/48712d8b753b8cb6c6abd662398fec70/KFC-Beverages.jpg?fm=webp&fit=fill"alt="menu 10">
+            <h3>BEVERAGE & DESSERTS</h3>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.ctfassets.net/wtodlh47qxpt/169o6qKazOgakFLMKkHUGY/d9d657af816a140bdaf3f5a7d64e3ef7/KFC-Veg.jpg?fm=webp&fit=fill"alt="menu 11">
+            <h3>VEG</h3>
+        </div>   
+    </div>
+  </div>
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <img src="https://images.ctfassets.net/wtodlh47qxpt/25FSYFuEtGct8NSrtpKe6d/b602f6fe0bf294e6a6dff5d7648bf594/KFC_Logo.svg?h=120&w=120&fm=webp&fit=fill" alt="KFC Logo" class="footer-logo">
+      
+
+    </div>
+    <div class="footer-column">
+      <h4>KFC India</h4>
+      <p>About KFC</p>
+      <p>KFC Care</p>
+      <p>Careers</p>
+      <p>Our Golden Past</p>
+      <p>Responsible Disclosure</p>
+    </div>
+    <div class="footer-column">
+      <h4>Legal</h4>
+      <p>Terms and Conditions</p>
+      <p>Privacy Policy</p>
+      <p>Disclaimer</p>
+      <p>Caution Notice</p>
+    </div>
+    <div class="footer-column">
+      <h4>KFC Food</h4>
+      <p>Menu</p>
+      <p>Order Lookup</p>
+      <p>Gift Card</p>
+      <p>Nutrition & Allergen</p>
+    </div>
+    <div class="footer-column">
+      <h4>Support</h4>
+      <p>Get Help</p>
+      <p>Contact Us</p>
+      <p>KFC Feedback</p>
+      <p>Privacy Policy</p>
+    </div>
+    <div class="footer-column">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/512px-Google_Play_Store_badge_EN.svg.png" alt="Google Play" class="footer-app">
+
+      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store" class="footer-app">
+    </div>
+  </div>
+  <p class="footer-bottom">Copyright © KFC Corporation 2025 All rights reserved</p>
+</footer>
+<!-- Font Awesome CDN (required for icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<div class="social-icons">
+  <a href="#" class="icon"><i class="fab fa-instagram"></i></a>
+  <a href="#" class="icon"><i class="fab fa-facebook-f"></i></a>
+  <a href="#" class="icon"><i class="fab fa-twitter"></i></a>
+</div>
+
+</body>
+</html>
+
